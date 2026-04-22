@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+checkpoints/
+*.obj
+*.mp4
+.DS_Store
+.venv/
+.idea/
+.vscode/
